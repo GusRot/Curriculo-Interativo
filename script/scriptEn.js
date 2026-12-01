@@ -35,7 +35,7 @@ renderResume({
                 "Theming, Core Web Vitals and performance; Hyvä (Tailwind + Alpine.js).",
                 "Accessibility audits and remediation (WCAG).",
                 "ERP integration with Adobe App Builder.",
-                "Magento upgrades (2.3 → 2.4.8).",
+                "Magento upgrades.",
                 "Industries: tactical & defense, food & organic, industrial, health, fitness and automotive.",
             ],
             tech: "Magento 2 / Adobe Commerce Cloud, PHP, JavaScript, Knockout, LESS, Hyvä, Tailwind, Adobe App Builder, Git, Bitbucket Pipelines",
@@ -71,27 +71,12 @@ renderResume({
             ],
         },
         {
-            title: "Mobile apps",
-            subtitle: "React Native / Expo",
+            title: "Fiski",
+            subtitle: "Management app for Brazilian micro and small service businesses",
             items: [
-                `MobileMoney: personal finance tracker. ${link("https://github.com/GusRot/MobileMoney", "Repository")}`,
-                `EdgeQR: fully offline QR code door access control, with access roles and history. ${link("https://github.com/GusRot/barcode-iot", "Repository")}`,
-            ],
-        },
-        {
-            title: "React applications",
-            subtitle: "Web front-end",
-            items: [
-                `dt-money: transaction tracker with Context API, Axios and MirageJS. ${link("https://dt-money-one.vercel.app", "Demo")} ${link("https://github.com/GusRot/DTMoney", "Repository")}`,
-                `e-commerce: Redux, Apollo Client and GraphQL, PLP/PDP/cart routes and dark mode. ${link("https://github.com/GusRot/e-commerce", "Repository")}`,
-                `Portfolio with all projects. ${link("https://portifolio-gusrot.vercel.app", "Open")}`,
-            ],
-        },
-        {
-            title: "Magento – public studies",
-            subtitle: "Study and presentation material",
-            items: [
-                `${link("https://github.com/GusRot/Magento-Quick-Learn", "Magento Quick Learn")} · ${link("https://github.com/GusRot/Magento-Theme", "Magento Theme")} · ${link("https://github.com/GusRot/Magento-Styles", "Magento Styles")}`,
+                "Mobile-first app with per-member agendas, appointments, customers, a public online booking page, revenue/MEI tracking and NFS-e (service invoice) issuance on the national API.",
+                "React Native (Expo), TypeScript, Fastify, PostgreSQL, Prisma.",
+                `Landing page: ${link("https://www.fiski.com.br", "fiski.com.br")}`,
             ],
         },
     ],
@@ -131,6 +116,6 @@ renderResume({
 
     complementary: [
         "English: <strong>advanced</strong> (TOEFL ITP) · Italian: <strong>basic</strong> · German: <strong>basic</strong>",
-        "Agile methodologies (Scrum, Kanban), code review and CI/CD.",
+        "Agile methodologies (Scrum, Kanban) and CI/CD.",
     ],
 });

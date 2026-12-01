@@ -5,7 +5,14 @@
 body {
     max-width: 750px;
     margin: 0px auto;
+    font-family: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
     font-size: 18px;
+    line-height: 1.3;
+    color: #222;
+}
+
+button {
+    font-family: inherit;
 }
 
 header {
@@ -69,6 +76,7 @@ h3 {
 
 .flex p {
     text-align: center;
+    font-size: 14px;
 }
 
 .flex i {
@@ -83,7 +91,7 @@ h3 {
 
 .img-pessoal {
     padding-top: 1%;
-    margin: auto auto auto 10%;
+    margin: auto 0 auto auto;
     width: 17%;
     border-radius: 50%;
 }
@@ -95,11 +103,8 @@ ul li {
 
 .apresentacao {
     font-size: 16px;
-    text-justify: distribute;
-    text-align: justify;
-    line-height: 19px;
-    margin-bottom: 10px;
-    text-indent: 45px;
+    line-height: 1.4;
+    margin-bottom: 6px;
 }
 
 .apresentacao a {
@@ -172,10 +177,11 @@ body h3 {
 
 .show-more-less {
     vertical-align: top;
-    width: 75px;
-    height: 14px;
+    width: auto;
+    padding: 1px 8px;
     margin: 2px auto;
-    font-size: 10px;
+    font-size: 11px;
+    line-height: 1.3;
 }
 
 .section {
@@ -187,11 +193,11 @@ body h3 {
 }
 
 li p {
-    text-align: justify;
+    text-align: left;
 }
 
 .profissional p {
-    padding: 0px 0px 4px 2.5%;
+    padding: 0px 0px 1px 2.5%;
     font-size: 16px;
     display: inline-block;
 }
@@ -221,7 +227,7 @@ li p {
 }
 
 footer {
-    padding: 40px 5%;
+    padding: 20px 5% 30px;
     text-align: right;
     background-color: #ebdbcc80;
 }
@@ -231,12 +237,11 @@ strong {
 }
 
 em {
-    font-style: italic;
+    font-style: normal;
 }
 
 em strong {
-    font-weight: 500;
-    text-decoration: underline;
+    font-weight: 600;
 }
 
 .none {
@@ -261,17 +266,8 @@ em strong {
         margin: 0px;
     }
 
-    .img-pessoal {
-        order: -1;
-        margin-left: 0;
-    }
-
-    .container {
-        justify-content: space-between;
-    }
-
     .container ul {
-        padding-left: 10%;
+        padding-left: 0;
     }
 }
 
@@ -280,6 +276,7 @@ em strong {
         flex-direction: column;
         justify-content: start;
         align-items: baseline;
+        margin-bottom: 10px;
     }
 
     .container ul {
@@ -310,7 +307,7 @@ em strong {
 
 #languages {
     flex-wrap: wrap;
-    gap: 12px;
+    gap: 8px;
 }
 
 .profissional li > p:first-child {
@@ -324,4 +321,21 @@ em strong {
 .profissional .links {
     font-size: 90%;
     text-decoration: underline;
+}
+
+main > ul {
+    margin-bottom: 14px;
+}
+
+main > ul:last-child {
+    margin-bottom: 0;
+    padding-bottom: 14px;
+}
+
+.profissional > li + li {
+    margin-top: 8px;
+}
+
+#courses > li + li {
+    margin-top: 2px;
 }

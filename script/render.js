@@ -52,7 +52,7 @@ function renderResume(resume) {
                     ${job.activities.map((item) => `<p class="arrow-before"><em>${item}</em></p>`).join("")}
                     <p class="arrow-before"><em><strong>${labels.tech}:</strong> ${job.tech}</em></p>
                 </div>
-            </li><br>`
+            </li>`
         )
         .join("");
 
@@ -64,7 +64,6 @@ function renderResume(resume) {
                 <div>
                     ${project.items.map((item) => `<p class="arrow-before"><em>${item}</em></p>`).join("")}
                 </div>
-                <br>
             </li>`
         )
         .join("");
